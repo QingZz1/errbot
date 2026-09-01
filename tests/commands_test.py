@@ -48,6 +48,22 @@ def test_status_load(testbot):
     assert "Load " in testbot.exec_command("!status load")
 
 
+def test_status_up_time(testbot):
+    assert "uptime" in testbot.exec_command("!status up_time")
+
+
+def test_status_up_time_with_format(testbot):
+    assert "uptime" in testbot.exec_command("!status up_time")
+    assert "1" in testbot.exec_command("!status up_time")
+    assert "0" in testbot.exec_command("!status up_time")
+
+
+def test_status_up_time_with_format2(testbot):
+    assert "uptime" in testbot.exec_command("!status up_time")
+    assert "1" in testbot.exec_command("!status up_time")
+    assert "0" in testbot.exec_command("!status up_time")
+
+
 def test_whoami(testbot):
     assert "person" in testbot.exec_command("!whoami")
     assert "gbin@localhost" in testbot.exec_command("!whoami")
